@@ -1,0 +1,27 @@
+Components
+- Points
+   - UnSelectablePoint (Invisible, works as smart anchor)
+       - ParallelPoint
+       - PerpPoint
+   - SelectablePoint
+       - DraggablePoint
+           - Point
+           - IntersectPoint
+           - PinPoint
+           - MidPoint
+- ShapeComponent
+    - FillableShape
+        - Circle
+        - Polygon
+        - Arc
+    - LineBaseShape
+        - LineSegment
+           - Edge
+           - Vector
+           - Axis
+        - Line
+           - ParallelLine
+           - PerpLine
+           - BisectorLine
+        - Ray
+- LaTeX
