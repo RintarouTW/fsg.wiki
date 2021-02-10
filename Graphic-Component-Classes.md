@@ -4,11 +4,12 @@ Components
        - ParallelPoint
        - PerpPoint
    - SelectablePoint
+       - IntersectPoint
+       - MidPoint
        - DraggablePoint
            - Point
-           - IntersectPoint
            - PinPoint
-           - MidPoint
+
 - ShapeComponent
     - FillableShape
         - Circle
