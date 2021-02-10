@@ -1,6 +1,6 @@
 Components
 - Points
-   - UnSelectablePoint (Invisible, works as smart anchor)
+   - InvisiblePoint (works as smart anchor)
        - ParallelPoint
        - PerpPoint
    - SelectablePoint
