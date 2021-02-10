@@ -1,1 +1,1 @@
-[Graphic Component Classes]()
+[Graphic Component Classes](Graphic-Component-Classes)
