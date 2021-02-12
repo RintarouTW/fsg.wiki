@@ -19,7 +19,9 @@ Components
       - LineSegment
         - Edge
         - Vector
-        - Axis : reference no other component.
+        - Axis
+          - reference no other component.
+          - always stay at the origin of the coordinate system.
       - Line
         - ParallelLine
         - PerpLine
