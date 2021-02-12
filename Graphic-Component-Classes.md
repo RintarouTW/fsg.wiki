@@ -10,13 +10,12 @@ Components
          - DraggablePoint
              - Point
              - PinPoint
-
-   - ShapeComponent
+   - Shape
         - FillableShape
             - Circle
             - Polygon
             - Arc
-        - LineBaseShape
+        - LineShape
             - LineSegment
                - Edge
                - Vector
