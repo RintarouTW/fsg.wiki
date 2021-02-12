@@ -1,36 +1,36 @@
 Components
 - InvisiblePoint (works as smart anchor)
-    - ParallelPoint
-    - PerpPoint
+  - ParallelPoint
+  - PerpPoint
 - SelectableComponent
-    - LaTeX
-    - SelectablePoint
-         - IntersectPoint
-         - MidPoint
-         - DraggablePoint
-             - Point
-             - PinPoint
-   - Shape
-        - FillableShape
-            - Circle
-            - Polygon
-            - Arc
-        - LineShape
-            - LineSegment
-               - Edge
-               - Vector
-               - Axis
-            - Line
-               - ParallelLine
-               - PerpLine
-               - BisectorLine
-            - Ray
+  - LaTeX
+  - SelectablePoint
+    - IntersectPoint
+    - MidPoint
+      - DraggablePoint
+      - Point
+        - PinPoint
+  - Shape
+    - FillableShape
+      - Circle
+      - Polygon
+      - Arc
+    - LineShape
+      - LineSegment
+        - Edge
+        - Vector
+        - Axis
+      - Line
+        - ParallelLine
+        - PerpLine
+        - BisectorLine
+      - Ray
 
 Elements without Component
 - UI
     - draw(canvas) : g
-    - .fsg-board
-    - .ui-select-box
+      - .fsg-board
+      - .ui-select-box
     - FSG_UI_LAYER
       - FSG_HOVER_FILTER
 - hidden points
