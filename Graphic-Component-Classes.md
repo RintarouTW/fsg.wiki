@@ -19,7 +19,7 @@ Components
       - LineSegment
         - Edge
         - Vector
-        - Axis
+        - Axis : reference no other component.
       - Line
         - ParallelLine
         - PerpLine
