@@ -7,9 +7,9 @@ Components
   - SelectablePoint
     - IntersectPoint
     - MidPoint
-      - DraggablePoint
+    - DraggablePoint
       - Point
-        - PinPoint
+      - PinPoint
   - Shape
     - FillableShape
       - Circle
