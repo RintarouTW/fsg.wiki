@@ -24,10 +24,10 @@ Components
           - reference no other component.
           - always stay at the origin of the coordinate system.
       - Line
-        - BisectorLine : Reference 3 point components
       - Ray
       - ParallelLine : Reference one line and one point components
       - PerpLine : Reference one line and one point components
+      - BisectorLine : Reference 3 point components
 
 Elements without Component
 - UI
