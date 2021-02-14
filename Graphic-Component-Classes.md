@@ -15,7 +15,7 @@ Components
       - Circle
       - Polygon
       - Arc
-    - LineShape
+    - LineShape : Reference at least 2 point components
       - LineSegment
         - Edge
         - Vector
@@ -23,9 +23,9 @@ Components
           - reference no other component.
           - always stay at the origin of the coordinate system.
       - Line
-        - ParallelLine
-        - PerpLine
-        - BisectorLine
+        - ParallelLine : Own a ParallelPoint component
+        - PerpLine : Own a PerpPoint component
+        - BisectorLine : Reference 3 point components
       - Ray
 
 Elements without Component
