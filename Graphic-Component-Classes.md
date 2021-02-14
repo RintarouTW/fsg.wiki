@@ -35,8 +35,5 @@ Elements without Component
       - .ui-select-box
     - FSG_UI_LAYER
       - FSG_HOVER_FILTER
-- hidden points
-    - axis-x-start/end
-    - axis-y-start/end
 - cover
     - Owned by the corresponding component(of)
