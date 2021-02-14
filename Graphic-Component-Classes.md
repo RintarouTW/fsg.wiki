@@ -1,6 +1,6 @@
 Components
   If the referenced element is removed, should be removed too.
-- InvisiblePoint (works as smart anchor)
+- InvisiblePoint (works as smart anchor) (Tobe Removed)
   - ParallelPoint
   - PerpPoint
 - SelectableComponent
