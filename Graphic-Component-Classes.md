@@ -10,7 +10,7 @@ Components
     - DraggablePoint
       - Point
       - PinPoint
-  - Shape
+  - Shape : Shape that own a cover element
     - FillableShape
       - Circle
       - Polygon
