@@ -4,7 +4,7 @@ Components : If the referenced element is removed, should be removed too. Each c
   - SelectablePoint : `<circle>`
     - IntersectPoint : Intersect point of lines and circles
     - MidPoint : Mid-point between two points
-    - DraggablePoint
+    - DraggablePoint : Handle the drag events(mouse down/up/move) to dragstart/dragend/dragmove events. Also override the select events for better performance. Subclasses could override the default event handlers too. Override the default event handlers is encouraged to reduce the number of event handlers per event for each element. Prevent event flooding is important to the performance of JavaScript and DOM.
       - Point
       - PinPoint
   - Shape : Shape that owns an additional invisible cover element which is used to make the shape easier to select.
