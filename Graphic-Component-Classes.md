@@ -1,7 +1,7 @@
 Components : If the referenced element is removed, should be removed too. Each component has it's own element and also an optional label(svg text). Component should implement the inspectable attributes interface that provides the information for the inspector of FSG builder.
 - SelectableComponent : Deal with Selection (mouse down/up events) and Mouse Hover (mouse enter/leave events)
-  - LaTeX
-  - SelectablePoint
+  - LaTeX : `<foreignObject>`
+  - SelectablePoint : `<circle>`
     - IntersectPoint
     - MidPoint
     - DraggablePoint
@@ -9,10 +9,10 @@ Components : If the referenced element is removed, should be removed too. Each c
       - PinPoint
   - Shape : Shape that own a cover element
     - FillableShape
-      - Circle
-      - Polygon
-      - Arc
-    - LineShape : Reference at least 2 components
+      - Circle : `<circle>`
+      - Polygon : `<polygon>`
+      - Arc : `<path>`
+    - LineShape : `<line>` Reference at least 2 components
       - LineSegment
         - Edge
         - Vector
