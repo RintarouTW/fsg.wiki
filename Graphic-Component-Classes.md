@@ -1,6 +1,6 @@
 Components
   If the referenced element is removed, should be removed too.
-- SelectableComponent
+- SelectableComponent : Deal with Selection(mouse down/up) and Mouse Hover(mouse enter/leave)
   - LaTeX
   - SelectablePoint
     - IntersectPoint
