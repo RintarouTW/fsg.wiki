@@ -2,12 +2,12 @@ Components : If the referenced element is removed, should be removed too. Each c
 - SelectableComponent : Deal with Selection (mouse down/up events) and Mouse Hover (mouse enter/leave events)
   - LaTeX : `<foreignObject>`
   - SelectablePoint : `<circle>`
-    - IntersectPoint
-    - MidPoint
+    - IntersectPoint : Intersect point of lines and circles
+    - MidPoint : Mid-point between two points
     - DraggablePoint
       - Point
       - PinPoint
-  - Shape : Shape that own a cover element
+  - Shape : Shape that owns an additional invisible cover element which is used to make the shape easier to select.
     - FillableShape
       - Circle : `<circle>`
       - Polygon : `<polygon>`
@@ -29,7 +29,7 @@ Elements without Component
 - UI
     - draw(canvas) : g
       - .fsg-board
-      - .ui-select-box
+      - .fsg-ui-select-box
     - FSG_UI_LAYER
       - FSG_HOVER_FILTER
 - cover
