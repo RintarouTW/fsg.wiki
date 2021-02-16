@@ -7,7 +7,7 @@ Components : If the referenced element is removed, should be removed too. Each c
     - DraggablePoint : Handle the drag events(mouse down/up/move) to dragstart/dragend/dragmove events. Also override the select events for better performance. Subclasses could override the default event handlers too. Override the default event handlers is encouraged to reduce the number of event handlers per event for each element. Prevent event flooding is important to the performance of JavaScript and DOM.
       - Point
       - PinPoint
-  - Shape : Shape that owns an additional invisible cover element which is used to make the shape easier to select.
+  - Shape : Shape that owns an additional invisible cover element which is used to make the shape easier to select in the builder. The cover element for each shape would be automatically generated, and the cover elements won't be saved to .svg file. While using `runtime(.min).js` to load and show the saved .svg, it won't create the cover elements at all, that we can get even better performance.
     - FillableShape
       - Circle : `<circle>`
       - Polygon : `<polygon>`
