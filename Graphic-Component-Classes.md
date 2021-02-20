@@ -24,6 +24,8 @@ Components : If the referenced element is removed, should be removed too. Each c
       - ParallelLine : Reference one line and one point components
       - PerpLine : Reference one line and one point components
       - BisectorLine : Reference 3 point components
+    - AngleMarker : Reference 3 point components
+    - LengthMarker : Reference 2 point components
 
 Elements without Component
 - UI
