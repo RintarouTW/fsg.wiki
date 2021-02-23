@@ -1,1 +1,2 @@
-[Graphic Component Classes](Graphic-Component-Classes)
+- [Component Design](Component-Design)
+- [Component Classes](Component-Classes)
