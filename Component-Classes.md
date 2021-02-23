@@ -1,31 +1,4 @@
-<img src='https://g.gravizo.com/svg?
- digraph G {
-   main -> parse -> execute;
-   main -> init;
-   main -> cleanup;
-   execute -> make_string;
-   execute -> printf
-   init -> make_string;
-   main -> printf;
-   execute -> compare;
- }
-'/>
-
-<img src='https://g.gravizo.com/svg?
-digraph {graph [rankdir=BT];
-graph [bgcolor=transparent];
-node[fontcolor="#888888";color="#888888"];
-edge [color="#888800"];
-SelectableComponent -> Component
-LaTeX, Shape, SelectablePoint -> SelectableComponent
-IntersectPoint, DraggablePoint, MidPoint -> SelectablePoint
-Point, PinPoint -> DraggablePoint
-FillableShape, LineShape, AngleMarker, LengthMarker -> Shape
-Circle, Polygon, Arc -> FillableShape
-Line, LineSegment, Ray, ParallelLine, PerpLine, BisectorLine -> LineShape
-"Edge", Vector, Axis -> LineSegment
-}
-'/>
+![](https://rintaroutw.github.io/fsg/images/components.svg)
 
 Components : If the referenced element is removed, should be removed too. Each component has it's own element and also an optional label(svg text). Component should implement the inspectable attributes interface that provides the information for the inspector of FSG builder.
 - SelectableComponent : Deal with Selection (mouse down/up events) and Mouse Hover (mouse enter/leave events)
