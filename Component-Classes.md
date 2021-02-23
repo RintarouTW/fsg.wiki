@@ -1,4 +1,4 @@
-<img src="https://rintaroutw.github.io/fsg/images/components.svg"/>
+<img src="https://github.com/RintarouTW/fsg/raw/master/images/components.svg"/>
 
 Components : If the referenced element is removed, should be removed too. Each component has it's own element and also an optional label(svg text). Component should implement the inspectable attributes interface that provides the information for the inspector of FSG builder.
 - SelectableComponent : Deal with Selection (mouse down/up events) and Mouse Hover (mouse enter/leave events)
