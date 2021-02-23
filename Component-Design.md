@@ -19,7 +19,7 @@ For example: a line component could reference two point components, whenever the
 
 ## element
 
-A component must own a svg element which holds the component number and refs information in the svg document.
+A component must own a svg element which holds the component number and refs attributes in the svg document.
 
 ## optional label element
 
