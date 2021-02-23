@@ -33,7 +33,7 @@
 
 ### Animate Polygon(<path> morphing)
 
-## Customize Theme
+## Custom Theme
 
 ## External Libs
 
