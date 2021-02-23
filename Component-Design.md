@@ -27,6 +27,18 @@ A component must own a svg element which holds the component number and refs att
 
 Each component could own an optional label element(svg text), set via `setText(text)` method.
 
+`setText()` or `setText('')` would remove the label element from the svg document.
+
+The label element contains `offset_x` and `offset_y` attributes that indicates the offset of the svg text from the center of the component. The center of the component is specified via `center()` method which is default implemented with
+
+```
+center() {
+  return { x: this.element.cx(), y: this.element.cy() }
+}
+```
+
+Subclasses could override `center()` to control the default position of the label element.
+
 ## Event handlers
 
 ### update()
