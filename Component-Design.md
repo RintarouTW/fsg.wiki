@@ -37,7 +37,7 @@ A component(subclasses) should implement the `update()` method as the event hand
 
 Once the referenced components are removed, the `remove()` method would be executed automatically to remove the all owned elements(such as label and default element) of this component.
 
-## Attribute Interface
+## Inspectable Attribute Interface
 
 ## Order Interface
 
