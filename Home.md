@@ -5,8 +5,11 @@
 
 ## Modules
 
+- code_editor.js
+- color_picker.js
 - drag.js
 - file.js
+- filter.js
 - history.js
 - inspector.js
 - keybinding.js
