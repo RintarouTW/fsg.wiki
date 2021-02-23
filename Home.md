@@ -5,6 +5,20 @@
 
 ## Modules
 
+- drag.js
+- file.js
+- history.js
+- inspector.js
+- keybinding.js
+- marker.js
+- menu.js
+- preference.js
+- script.js
+- selection.js
+- server.js
+- style.js
+- ui.js
+
 ## Builder and Runtime
 
 - main.js
