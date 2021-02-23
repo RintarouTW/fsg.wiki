@@ -5,6 +5,11 @@
 
 ## Modules
 
+## External Libs
+
+- KaTeX
+- svgjs
+
 ## Builder and Runtime
 
 - main.js
