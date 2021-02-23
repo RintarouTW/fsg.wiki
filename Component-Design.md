@@ -17,6 +17,8 @@ Each component must has a unique component in the svg document. When the svg doc
 A component can only reference exist components via `refs` which is an array of component numbers.
 For example: a line component could reference two point components, whenever the referenced point components were updated, the line component should be updated too.
 
+`refs` attributes in element is the component numbers seperated by `,`. Once it's loaded, it must be `undefined` or an array of (component) numbers(`Number` type).
+
 ## element
 
 A component must own a svg element which holds the component number and refs attributes in the svg document.
@@ -24,3 +26,23 @@ A component must own a svg element which holds the component number and refs att
 ## optional label element
 
 Each component could own an optional label element(svg text), set via `setText(text)` method.
+
+## Event handlers
+
+### update()
+
+A component(subclasses) should implement the `update()` method as the event handler that update the elements when the referenced components are changed(updated).
+
+### remove()
+
+Once the referenced components are removed, the `remove()` method would be executed automatically to remove the all owned elements(such as label and default element) of this component.
+
+## Attribute Interface
+
+## Order Interface
+
+Managed the z-order of the element in the svg document.
+
+## Undo Interface
+
+`undo()`
