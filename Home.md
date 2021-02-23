@@ -5,22 +5,22 @@
 
 ## Modules
 
-- code_editor.js
-- color_picker.js
-- drag.js
-- file.js
-- filter.js
-- history.js
-- inspector.js
-- keybinding.js
-- marker.js
-- menu.js
-- preference.js
-- script.js
-- selection.js
-- server.js
-- style.js
-- ui.js
+- code_editor.js : Code Mirror editor used only in the builder.
+- color_picker.js : `iro` color picker used only in the builder.
+- drag.js : mouse event handling (mouse dragging/drag to select)
+- file.js : save/load to/from .svg
+- filter.js : not used yet. (reserved for the furture)
+- history.js : The undo/redo module
+- inspector.js : Inspector module used only in the builder.
+- keybinding.js : Major Key event handler used only in the builder.
+- marker.js : defined reusable svg markers.
+- menu.js : Custom SVG menu module used in both the builder and runtime.
+- preference.js : Custom SVG preference dialog used only in the builder.
+- script.js : load/detect/execute the user script.
+- selection.js : Component selection module
+- server.js : Send/Load .svg to/from the server for the edit function of runtime.
+- style.js : Style change actions to support undo/redo
+- ui.js : ui helpers for simple animations used in the builder.
 
 ## Builder and Runtime
 
