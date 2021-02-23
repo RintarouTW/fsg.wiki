@@ -31,10 +31,10 @@ Components : If the referenced element is removed, should be removed too. Each c
 
 Elements without Component
 - UI
-    - draw(canvas) : g
+    - draw(canvas) : `<g>`
       - .fsg-board
       - .fsg-ui-select-box
     - FSG_UI_LAYER
       - FSG_HOVER_FILTER
 - cover
-    - Owned by the corresponding component(of)
+    - Owned by the corresponding shape component(of)
