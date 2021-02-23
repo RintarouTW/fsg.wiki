@@ -40,13 +40,19 @@ Once the referenced components are removed, the `remove()` method would be execu
 ## Inspectable Attribute Interface
 
 - `getAttributes()` : return all inspectable attribute names as an array.
-- `getAttribute(name)` : return the value of the specified attribute name.
-- `setAttribute(name, value)` : set the attribute to the value.
+- `getAttribute(attributeName)` : return the value of the specified attribute name.
+- `setAttribute(attributeName, value)` : set the attribute to the value.
 
 ## Order Interface
 
 Managed the z-order of the element in the svg document.
 
+- `forward()`
+- `backward()`
+- `front()`
+- `back()`
+
 ## Undo Interface
 
-`undo()`
+- `undo()` : default implementation is just call `remove()`
+- redo() is completely handled automatically in `history.js`.
