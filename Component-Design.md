@@ -19,7 +19,7 @@ For example: a line component could reference two point components, whenever the
 
 `refs` attributes in element is the component numbers seperated by `,`. Once it's loaded, it must be `undefined` or an array of (component) numbers(`Number` type).
 
-## element
+## default element
 
 A component must own a svg element which holds the component number and refs attributes in the svg document.
 
@@ -29,7 +29,7 @@ Each component could own an optional label element(svg text), set via `setText(t
 
 `setText()` or `setText('')` would remove the label element from the svg document.
 
-The label element contains `offset_x` and `offset_y` attributes that indicates the offset of the svg text from the center of the component. The center of the component is specified via `center()` method which is default implemented with
+The label element contains `offset_x` and `offset_y` attributes that indicates the offset of the svg text relative to the center of the component. The center of the component is specified via `center()` method which is default implemented with
 
 ```
 center() {
