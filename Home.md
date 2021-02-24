@@ -54,7 +54,7 @@ SVG('#p1').animate(1000).move(100, 100).update()
 ## External Libs
 
 - `KaTeX` : `katex.min.js` is required only in the builder for rendering `LaTeX` to `html` which is the content of the svg `<foreignObject>` element. The rendered and saved svg is like the result of SSR(server side rendering). So, only `katex.min.css` is required in the runtime. It's extremely fast and the real bottle neck for the runtime is downloading the `KaTeX` math fonts from CDN.
-- `svgjs` : `svg.min.js` is required in both the builder and the runtime. FSG use `svgjs` to deal with most SVG elements manipulation and animations and it works really well and fast. By using `svgjs`, there's no need to reinvent the wheels.
+- `SVG.js` : `svg.min.js` is required in both the builder and the runtime. FSG use `svgjs` to deal with most SVG elements manipulation and animations and it works really well and fast. By using `svgjs`, there's no need to reinvent the wheels.
 
 ## Local Dev
 
