@@ -49,7 +49,7 @@ SVG('#p1').anime(1000).dmove(100, 100)
 4. press `ctrl+e` or the run button in the inspector to execute the script you just entered.
 5. that's it.
 
-### Animate Polygon(<path> morphing)
+### Animate Polygon(`<path>` morphing)
 
 ## Custom Theme
 
