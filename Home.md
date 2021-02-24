@@ -37,6 +37,8 @@ At the same time, since SVG support path morphing animation which is exactly als
 
 ### Animate Point
 
+<a href="https://raintaroutw.github.io/fsg/test/fsg-animate-point.svg"><img src="https://rintaroutw.github.io/fsg/test/fsg-animate-point.svg"/></a>
+
 1. give the point an `id` named `p1`.
 2. press `F1` to the code editor.
 3. enter the following one line of code
