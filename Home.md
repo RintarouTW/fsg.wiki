@@ -53,6 +53,20 @@ SVG('#p1').anime(1000).dmove(100, 100)
 
 <a href="https://rintaroutw.github.io/fsg/test/fsg-animate-polygon.svg"><img src="https://rintaroutw.github.io/fsg/test/fsg-animate-polygon.svg"/></a>
 
+1. create two polygons(named `id` with `p1` and `p2`)
+2. enter the following one line of code in the code editor.
+
+```
+SVG('#p1').anime(1000).plot(SVG('#p2').array())
+```
+3. Run the code with `ctrl+e` or press the run button.
+
+The `p1` polygon would transform to `p2`. That's it, simple and fast.
+
+Be aware that when you create the polygon, the point order matters to the mapping between `p1` and `p2`. That's exactly how SVG path morphing works. So we can easily create the polygons to transform to or from.
+
+Also the original points used to create the polygons won't change their position during the animation since they're not part of the animation at all, only `p1` is animated, and we use `p2`'s path array as the final target for `p1`'s path to transform to.
+
 ## Custom Theme
 
 ## External Libs
