@@ -42,7 +42,7 @@ At the same time, since SVG support path morphing animation which is exactly als
 3. enter the following one line of code
 
 ```
-SVG('#p1').animate(1000).move(100, 100).update()
+SVG('#p1').anime(1000).move(100, 100)
 ```
 4. press `ctrl+e` or the run button in the inspector to execute the script you just entered.
 5. that's it.
