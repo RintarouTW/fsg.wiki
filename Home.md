@@ -51,6 +51,8 @@ SVG('#p1').anime(1000).dmove(100, 100)
 
 ### Animate Polygon(`<path>` morphing)
 
+<a href="https://rintaroutw.github.io/fsg/test/fsg-animate-polygon.svg"><img src="https://rintaroutw.github.io/fsg/test/fsg-animate-polygon.svg"/></a>
+
 ## Custom Theme
 
 ## External Libs
