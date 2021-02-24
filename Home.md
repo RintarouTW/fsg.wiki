@@ -1,4 +1,4 @@
-## Component
+## Components
 
 - [Design Concept](Component-Design)
 - [Classes](Component-Classes)
