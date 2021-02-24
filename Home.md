@@ -27,9 +27,25 @@
 - main.js
 - runtime.js
 
-## Animation
+## How to Animate?
+
+FSG uses [SVG.js](https://svgjs.com) as the animation library. It's easy to write few lines of code to animate the svg elements.
+
+The geometry built with FSG builder is all based on `Point`. Most of the time, we just animate the point and all the shapes(lines/circles/polygons) that referenced this point would be automatically animated too. 
+
+At the same time, since SVG support path morphing animation which is exactly also based on points, we can easily construct the end polygon with the same amount of points as the polygon you want to animate. Then simply ask SVG.js to morph the polygon to the end points array with few lines of code.
 
 ### Animate Point
+
+1. give the point an `id` named `p1`.
+2. press `F1` to the code editor.
+3. enter the following one line of code
+
+```
+SVG('#p1').animate(1000).move(100, 100).update()
+```
+4. press `ctrl+e` or the run button in the inspector to execute the script you just entered.
+5. that's it.
 
 ### Animate Polygon(<path> morphing)
 
