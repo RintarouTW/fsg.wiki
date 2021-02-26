@@ -1,0 +1,1 @@
+![](https://rintaroutw.github.io/fsg/images/event-system-design.svg)
