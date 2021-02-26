@@ -2,6 +2,7 @@
 
 - [Design Concept](Component-Design)
 - [Classes](Component-Classes)
+- [Events](Event-System-Design)
 
 ## Modules
 
