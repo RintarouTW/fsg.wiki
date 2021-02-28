@@ -78,6 +78,10 @@ Be aware that when you create the polygon, the point order matters to the mappin
 
 Also the original points used to create the polygons won't change their position during the animation since they're not part of the animation at all, only `p1` is animated, and we use `p2`'s path array as the final target for `p1`'s path to transform to.
 
+### Animate Multiple Elements
+
+[Animate Polygon and it's points](Animate-Polygon-and-it's-points)
+
 ## Custom Theme
 
 ## External Libs
