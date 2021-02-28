@@ -6,6 +6,8 @@ const elements = Array.from(polygon.component.points).concat([polygon]) // get a
 const timeline = new SVG.Timeline() // the shared animation timeline for all elements
 elements.forEach(element => {
   element.timeline(timeline) // use the same timeline
-  element.animate(1000, 0, 'absolute').rotate(90, 0, 0) // use animate() instead of anime(), so it won't trigger the update event while animate the points which are referenced by the polygon
+  // use animate() instead of anime(), so it won't trigger the update event
+  // while animate the points which are referenced by the polygon
+  element.animate(1000, 0, 'absolute').rotate(90, 0, 0)
 })
 ```
