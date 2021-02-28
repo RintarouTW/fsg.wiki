@@ -35,8 +35,12 @@ Since `FSG` is updated so often and the file format isn't not fixed, the attribu
 
 ## Builder and Runtime
 
-- main.js
-- runtime.js
+- main.js : The main function of FSG builder
+- runtime.js : The main function of `runtime.min.js`
+
+`FSG Builder` and Runtime are two build targets of this project. As the names indicating, FSG Builder is the authoring tool to construct the geometry and then save it to a `.svg` file.
+
+`FSG Runtime` is the required library to render the `.svg` file to the web page. Like the introduction of README.md, there're many ways to render `.svg` files with this runtime. You may choose the best way for your requirement.
 
 ## How to Animate?
 
