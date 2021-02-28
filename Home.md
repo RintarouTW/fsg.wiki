@@ -21,7 +21,7 @@ Since `FSG` is updated so often and the file format is NOT fixed yet, the attrib
 - drag.js : mouse event handling (mouse dragging/drag to select)
 - file.js : save/load to/from `.svg` and reconstruct the corresponding components.
 - filter.js : not used yet. (reserved for the furture)
-- history.js : The undo/redo module
+- history.js : The undo/redo action module
 - inspector.js : Inspector module used only in the builder.
 - keybinding.js : Major Key event handler used only in the builder.
 - marker.js : defined reusable svg markers.
