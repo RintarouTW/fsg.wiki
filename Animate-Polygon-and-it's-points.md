@@ -13,7 +13,7 @@ const timeline = new SVG.Timeline()
 elements.forEach(element => {
   element.timeline(timeline) // use the same timeline
   // use animate() instead of anime(), so it won't trigger the update event
-  // while animate the points which are referenced by the polygon
+  // while animating the points which are referenced by the polygon
   element.animate(1000, 0, 'absolute').rotate(90, 0, 0)
 })
 ```
