@@ -1,5 +1,8 @@
 ## Rotate Polygon and it's points
 
+<a href="https://rintaroutw.github.io/fsg/test/fsg-animate-polygon.svg"><img src="https://rintaroutw.github.io/fsg/test/fsg-animate-polygon-and-points.svg"/></a>
+
+
 ```javascript
 // get the polygon element
 const polygon = SVG('#polygon')
