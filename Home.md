@@ -6,7 +6,7 @@
 
 ### Forward Compatibility instead of Backward Compatibility 
 
-Since `FSG` is updated so often and the file format is NOT fixed yet, the attribute names/values may change or even removed. New builder and runtime may not work on old file format. Traditionally, coding for backward compatibility would cause lots of redundant code and increase tons of complexity/bugs to maintain. `FSG` provides the `convert.html` to convert old files to the updated file format instead. Personally, I call this strategy `Forward Compatibility`. Update the content to the newest file format to make your work to live forever.
+Since `FSG` is updated so often and the file format is NOT fixed yet, the attribute names/values may change or even be removed. New builder and runtime may not work on old file format. Traditionally, coding for backward compatibility would cause lots of redundant code and increase tons of complexity/bugs to maintain. `FSG` provides the `convert.html` to convert old files to the updated file format instead. Personally, I call this strategy `Forward Compatibility`. Update the content to the newest file format to make your work to live forever.
 
 ## Components
 
