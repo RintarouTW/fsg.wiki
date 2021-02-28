@@ -44,11 +44,11 @@ Since `FSG` is updated so often and the file format is NOT fixed yet, the attrib
 
 ## How to Animate?
 
-FSG uses [SVG.js](https://svgjs.com) as the animation library. It's easy to write few lines of code to animate the svg elements.
+FSG uses [SVG.js](https://svgjs.com) as the animation library. It's easy to write few lines of code to animate SVG elements.
 
-The geometry built with FSG builder is all based on `Point`. Most of the time, we just animate the point and all the shapes(lines/circles/polygons) that referenced this point would be automatically animated too. 
+The geometry built with `FSG Builder` is all based on `Point`. Most of the time, we just animate the point and all the shapes(lines/circles/polygons) that referenced this point would be automatically animated too. 
 
-At the same time, since SVG support path morphing animation which is exactly also based on points, we can easily construct the end polygon with the same amount of points as the polygon you want to animate. Then simply ask SVG.js to morph the polygon to the end points array with few lines of code.
+At the same time, since SVG support path morphing animation which is exactly also based on points, we can easily construct the end polygon with the same amount of points as the polygon you want to animate. Then simply ask `SVG.js` to morph the polygon to the end points array with few lines of code.
 
 ### Animate Point
 
