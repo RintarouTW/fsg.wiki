@@ -1,9 +1,15 @@
 ## Rotate Polygon and it's points
 
 ```javascript
-const polygon = SVG('#polygon') // get the polygon element
-const elements = Array.from(polygon.component.points).concat([polygon]) // get all the points of the polygon with itself.
-const timeline = new SVG.Timeline() // the shared animation timeline for all elements
+// get the polygon element
+const polygon = SVG('#polygon')
+
+// get all the points of the polygon with itself.
+const elements = Array.from(polygon.component.points).concat([polygon])
+
+// the shared animation timeline for all elements
+const timeline = new SVG.Timeline()
+
 elements.forEach(element => {
   element.timeline(timeline) // use the same timeline
   // use animate() instead of anime(), so it won't trigger the update event
