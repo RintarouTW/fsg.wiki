@@ -5,7 +5,7 @@ const polygon = SVG('#polygon') // get the polygon element
 const elements = Array.from(polygon.component.points).concat([polygon]) // get all the points of the polygon with itself.
 const timeline = new SVG.Timeline() // the shared animation timeline for all elements
 elements.forEach(element => {
-  element.timeline(timeline)
+  element.timeline(timeline) // use the same timeline
   element.animate(1000, 0, 'absolute').rotate(90, 0, 0) // use animate() instead of anime(), so it won't trigger the update event while animate the points which are referenced by the polygon
 })
 ```
