@@ -40,7 +40,7 @@ Since `FSG` is updated so often and the file format isn't not fixed, the attribu
 
 `FSG Builder` and `FSG Runtime` are two build targets of this project. As the names indicating, FSG Builder is the authoring tool to construct the geometry and then save it to a `.svg` file.
 
-`FSG Runtime` is the required library to render the `.svg` file to the web page. Like the introduction in [README.md](https://rintaroutw.github.com/fsg), there're many ways to render `.svg` files with this runtime. You may choose the best way for your requirement.
+`FSG Runtime` is the required library to render the `.svg` file to the web page. Like the introduction in [README.md](https://github.com/RintarouTW/fsg), there're many ways to render `.svg` files with this runtime. You may choose the best way for your requirement.
 
 ## How to Animate?
 
