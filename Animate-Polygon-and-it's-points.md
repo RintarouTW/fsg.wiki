@@ -2,11 +2,10 @@
 
 ```javascript
 const polygon = SVG('#polygon')
-const points = [...polygon.component.points]
-const targets = [poly, ...points]
+const elements = Array.from(polygon.component.points).concat([polygon])
 const timeline = new SVG.Timeline()
-targets.forEach(p => {
-	p.timeline(timeline)
-	p.animate(1000, 0, 'absolute').rotate(90, 0, 0)
+elements.forEach(element => {
+	element.timeline(timeline)
+	element.animate(1000, 0, 'absolute').rotate(90, 0, 0)
 })
 ```
