@@ -23,7 +23,7 @@
   - LineShape
     - Stroke only
   - Marker
-    - Stroke and Fill
+    - Stroke only
   - FillableShape
     - Stroke and Fill
 - LaTeX
@@ -33,8 +33,13 @@
 
 All point components are Non-style-able.
 
+## Supported Style Attributes
+
+- `getAttributes()` should include `'fill'` if supports fill style.
+- `getAttributes()` should include `'stroke'` and/or `'fsg-stroke-type'` if supports stroke style.
+
 ## Change Style by `Component.setAttribute()`
 
 - `setAttribute('fill', value)`
 - `setAttribute('stroke', value)`
-- `setAttribute('stroke-type', value)`
+- `setAttribute('fsg-stroke-type', value)`
