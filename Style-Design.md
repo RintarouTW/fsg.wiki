@@ -32,3 +32,9 @@
 ## Non-Style-able Components
 
 All point components are Non-style-able.
+
+## Change Style by `Component.setAttribute()`
+
+- `setAttribute('fill', value)`
+- `setAttribute('stroke', value)`
+- `setAttribute('stroke-type', value)`
