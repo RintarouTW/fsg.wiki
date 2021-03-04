@@ -1,21 +1,21 @@
 ## Style
 
 - Stroke
-  - Stroke Types
-    - Solid
-    - Dashed
+  - Stroke Types (FSG Attribute: fsg-stroke-type)
+    - Solid `fsg-stroke-type = "solid"`
+    - Dashed `fsg-stroke-type = "dashed"/"dashed2"/"dashed3"/"dashed4"`
   - Stroke Color
-    - none
-    - CSS color string
+    - `fill="none"`
+    - `fill=[CSS color string]`
 - Fill Color
-  - none
-  - CSS color string
+  - `fill="none"`
+  - `fill=[CSS color string]`
 
 ### CSS Color String
 
-- #fff : Hex3
-- #ffffff : Hex6
-- #ffffffff : Hex8
+- `#fff` : Hex3
+- `#ffffff` : Hex6
+- `#ffffffff` : Hex8
 
 ## Style-able Components
 
