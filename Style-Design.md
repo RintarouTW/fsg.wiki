@@ -27,7 +27,7 @@
   - FillableShape
     - Stroke and Fill
 - LaTeX
-    - Stroke only
+    - Stroke Color only (no stroke type)
 
 ## Non-Style-able Components
 
