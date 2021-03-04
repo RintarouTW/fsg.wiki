@@ -1,7 +1,7 @@
 ## Style
 
 - Stroke
-  - Stroke Types (FSG Attribute: fsg-stroke-type)
+  - Stroke Types (FSG Attribute: `fsg-stroke-type`)
     - Solid `fsg-stroke-type = "solid"`
     - Dashed `fsg-stroke-type = "dashed"/"dashed2"/"dashed3"/"dashed4"`
   - Stroke Color
