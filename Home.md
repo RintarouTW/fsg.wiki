@@ -85,7 +85,7 @@ Also the original points used to create the polygons won't change their position
 
 ### Animate Multiple Elements
 
-[Animate Polygon and it's points](Animate-Polygon-and-it's-points)
+[Animate Polygon with it's points](Animate-Polygon-with-it's-points)
 
 ## Custom Theme
 
