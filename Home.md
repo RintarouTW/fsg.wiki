@@ -13,6 +13,7 @@ Since `FSG` is updated so often and the file format is NOT fixed yet, the attrib
 - [Design Concept](Component-Design)
 - [Classes](Component-Classes)
 - [Event System](Event-System-Design)
+- [Style Design](Style-Design)
 
 ## Modules
 
