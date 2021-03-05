@@ -19,11 +19,7 @@
 
 ## Style-able Components
 
-- Shape
-  - LineShape
-    - Stroke only
-  - Marker
-    - Stroke only
+- Shape : Stroke Type and Stroke Color
   - FillableShape
     - Stroke and Fill
 - LaTeX
