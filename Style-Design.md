@@ -2,8 +2,8 @@
 
 - Stroke
   - Stroke Types (FSG Attribute: `fsg-stroke-type`)
-    - Solid no `fsg-stroke-type`
-    - Dashed `fsg-stroke-type = "dashed"/"dashed2"/"dashed3"/"dashed4"`
+    - Solid : no `fsg-stroke-type`
+    - Dashed : `fsg-stroke-type = "dashed"/"dashed2"/"dashed3"/"dashed4"`
   - Stroke Color
     - `fill="none"`
     - `fill=[CSS color string]`
