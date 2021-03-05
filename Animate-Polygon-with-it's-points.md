@@ -1,4 +1,4 @@
-## Rotate Polygon and it's points
+## Rotate Polygon with it's points
 
 <a href="https://rintaroutw.github.io/fsg/test/fsg-animate-polygon.svg"><img src="https://rintaroutw.github.io/fsg/test/fsg-animate-polygon-and-points.svg"/></a>
 
