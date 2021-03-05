@@ -97,4 +97,4 @@ Also the original points used to create the polygons won't change their position
 ## Local Dev
 
 - dev.html
-- rollup.sh
+- build.sh
